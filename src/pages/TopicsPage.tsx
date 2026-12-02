@@ -55,6 +55,7 @@ const clusters = [
     items: [
       { to: "/industry/trade-tariff", title: "Trade & Tariff", desc: "Tariff strategy, sanctions, export controls and trade remedies." },
       { to: "/industry/transportation", title: "Transportation", desc: "Maritime, logistics and mobility." },
+      { to: "/industry/marine-offshore-renewables", title: "Marine & Offshore Renewables", desc: "Offshore wind and marine contracts, vessel charters, subsea cables and cross-border risk." },
       { to: "/industry/blockchain-digital-assets", title: "Blockchain & Digital Assets", desc: "MAS DPT licensing, tokenisation and digital-asset structuring." },
       { to: "/industry/wellness-health", title: "Wellness & Health", desc: "Healthtech, life sciences and wellness regulation." },
       { to: "/industry/fractional-gc", title: "Fractional General Counsel", desc: "Outsourced senior-level legal support." },
